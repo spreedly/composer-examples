@@ -2,8 +2,6 @@
 # Each sidecar's DODGEBALL_API_URL and DODGEBALL_SECRET_KEY come from its .env file.
 # Copy .env.example to .env in each folder you want to run and fill in your credentials.
 #
-# The Java SDK is not yet on Maven Central, so the Java sidecar builds it from a clone of
-# composer-sdk-server-java next to this repository (the "sdk" build context below).
 # Paths are relative to this file (composer-examples/server).
 
 services:
@@ -55,8 +53,6 @@ services:
   java-sidecar:
     build:
       context: ./java
-      additional_contexts:
-        sdk: ../../composer-sdk-server-java
     ports:
       - "127.0.0.1:3025:3025"
     env_file:
