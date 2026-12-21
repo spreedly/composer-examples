@@ -16,7 +16,6 @@
   </properties>
 
   <dependencies>
-  <!-- Until composer-sdk-server is on Maven Central, install the sibling SDK locally (see Dockerfile). -->
     <dependency>
       <groupId>com.spreedly</groupId>
       <artifactId>composer-sdk-server</artifactId>
